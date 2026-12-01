@@ -1,62 +1,50 @@
-# React Native Flappy Bird Clone
+# React Native Flappy Bird
 
-This project is a clone of the classic Flappy Bird game developed using React Native.
+A Flappy Bird clone built with React Native Skia and Reanimated.
 
-## Technologies Used
+Tap to flap, pass through the pipes, and build your score. The game includes sound effects, collision detection, moving ground, and a day/night transition every three points. Tap again after a collision to restart.
 
-- **React Native**: For mobile app development.
-- **React Native Skia**: For 2D graphics rendering.
-- **React Native Reanimated**: For animations.
-- **Expo Audio**: For playing sound files.
-- **React Native Gesture Handler**: For handling touch and gesture interactions.
+## Demo
 
-## Features
+[Gameplay video](https://github.com/kagantemizkan/RNflappyBird/assets/46727689/07ccfb07-f06b-432c-b083-02cca6d238d2)
 
-- **Day-Night Cycle**: The background switches between day and night every 3 points.
-- **Sound Effects**: Includes wing flapping, hitting, and point scoring sounds.
-- **Animated Base Movement**: The base moves continuously.
-- **Dynamic Obstacles**: Pipes move and reposition dynamically.
-- **Score Display**: The player's current score is displayed on the screen.
-- **Collision Detection**: The game ends if the bird hits the pipes or the ground.
-- **Restart Game**: Touch the screen to restart the game after it ends.
-
-## Usage
-
-When the app starts, tap the screen to make the bird fly and try to pass through the pipes. The background will switch between day and night every 3 points.
-
-## Screenshots
-
-Here are some screenshots of the app:
-
-[video.webm](https://github.com/kagantemizkan/RNflappyBird/assets/46727689/07ccfb07-f06b-432c-b083-02cca6d238d2)
-
-<p float="left">
-  <img src="https://github.com/kagantemizkan/RNflappyBird/assets/46727689/1479894d-02eb-4f84-9851-3f3758e41d38" alt="Day Background" width="200"/>
-  <img src="https://github.com/kagantemizkan/RNflappyBird/assets/46727689/75a7d35b-e761-421c-8f0e-6f8012dbc0eb" alt="Night Background" width="200"/>
+<p align="center">
+  <img src="https://github.com/kagantemizkan/RNflappyBird/assets/46727689/1479894d-02eb-4f84-9851-3f3758e41d38" alt="Daytime gameplay" width="220" />
+  <img src="https://github.com/kagantemizkan/RNflappyBird/assets/46727689/75a7d35b-e761-421c-8f0e-6f8012dbc0eb" alt="Nighttime gameplay" width="220" />
 </p>
 
-## Installation
+## Tech stack
 
-To run the project, follow these steps:
+React Native · Expo SDK 51 · JavaScript · React Native Skia · Reanimated · Gesture Handler · Expo AV
 
-1. **Clone the Repository:**
-    ```sh
-    git clone https://github.com/your_username/flappy-bird-clone.git
-    cd flappy-bird-clone
-    ```
+### Requirements
 
-2. **Install Dependencies:**
-    ```sh
-    npm install
-    ```
+Node.js and npm compatible with Expo SDK 51, plus an Expo Go version or development build compatible with this SDK. For simulators, use Xcode on macOS for iOS or Android Studio for Android.
 
-3. **Start the Application:**
-    ```sh
-    npm start
-    ```
-    
-## 🚀 More
+### Install
 
-If you would like to contribute, please open a pull request or create an issue.
+```bash
+git clone https://github.com/kagantemizkan/RNflappyBird.git
+cd RNflappyBird
+npm ci
+```
 
-Go check out [notJust․dev](https://www.youtube.com/watch?v=9F4aICEisVI) for the tutorial 
+### Run
+
+```bash
+npm start
+
+# iOS simulator
+npm run ios
+
+# Android device or emulator
+npm run android
+```
+
+## Credits
+
+Built with guidance from the [notJust.dev tutorial](https://www.youtube.com/watch?v=9F4aICEisVI).
+
+## License
+
+No license file has been added to this repository.
