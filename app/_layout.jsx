@@ -4,6 +4,9 @@ import { useWindowDimensions, StatusBar, Platform, Dimensions, Alert } from "rea
 import { useSharedValue, withTiming, Easing, withSequence, withRepeat, useFrameCallback, useDerivedValue, interpolate, useAnimatedReaction, runOnJS, cancelAnimation } from "react-native-reanimated";
 import { GestureHandlerRootView, GestureDetector, Gesture } from 'react-native-gesture-handler';
 import { Audio } from 'expo-av';
+import * as SplashScreen from 'expo-splash-screen';
+
+SplashScreen.preventAutoHideAsync().catch(console.warn);
 
 
 const GRAVITY = 1000;
@@ -43,6 +46,9 @@ const App = () => {
     8: useImage(require("../assets/sprites/8.png")),
     9: useImage(require("../assets/sprites/9.png"))
   }
+
+  const assetsReady = [bg, bgNight, bird, pipeBottom, pipeTop, base, ...Object.values(digitImages)].every(Boolean);
+  const gameReady = useSharedValue(false);
 
   const [score, setScore] = useState(0)
   const [digits, setDigits] = useState(["0"])
@@ -226,7 +232,7 @@ const App = () => {
   )
 
   useFrameCallback(({ timeSincePreviousFrame: dt }) => {
-    if (!dt || gameOver.value) {
+    if (!dt || !gameReady.value || gameOver.value) {
       return
     }
     birdY.value = birdY.value + (birdYVelocity.value * dt) / 1000;
@@ -234,9 +240,13 @@ const App = () => {
   });
 
   useEffect(() => {
-    moveTheMap()
-    moveTheBase()
-  }, [])
+    if (!assetsReady) return;
+
+    moveTheMap();
+    moveTheBase();
+    gameReady.value = true;
+    SplashScreen.hideAsync().catch(console.warn);
+  }, [assetsReady])
 
 
   const restartGame = () => {
