@@ -6,11 +6,11 @@ Tap to flap, pass through the pipes, and build your score. The game includes sou
 
 ## Demo
 
-[Gameplay video](https://github.com/kagantemizkan/RNflappyBird/assets/46727689/07ccfb07-f06b-432c-b083-02cca6d238d2)
+[Gameplay video](https://github.com/kagantemizkan/react-native-flappy-bird/assets/46727689/07ccfb07-f06b-432c-b083-02cca6d238d2)
 
 <p align="center">
-  <img src="https://github.com/kagantemizkan/RNflappyBird/assets/46727689/1479894d-02eb-4f84-9851-3f3758e41d38" alt="Daytime gameplay" width="220" />
-  <img src="https://github.com/kagantemizkan/RNflappyBird/assets/46727689/75a7d35b-e761-421c-8f0e-6f8012dbc0eb" alt="Nighttime gameplay" width="220" />
+  <img src="https://github.com/kagantemizkan/react-native-flappy-bird/assets/46727689/1479894d-02eb-4f84-9851-3f3758e41d38" alt="Daytime gameplay" width="220" />
+  <img src="https://github.com/kagantemizkan/react-native-flappy-bird/assets/46727689/75a7d35b-e761-421c-8f0e-6f8012dbc0eb" alt="Nighttime gameplay" width="220" />
 </p>
 
 ## Tech stack
@@ -24,8 +24,8 @@ Node.js and npm compatible with Expo SDK 51, plus an Expo Go version or developm
 ### Install
 
 ```bash
-git clone https://github.com/kagantemizkan/RNflappyBird.git
-cd RNflappyBird
+git clone https://github.com/kagantemizkan/react-native-flappy-bird.git
+cd react-native-flappy-bird
 npm ci
 ```
 
